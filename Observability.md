@@ -51,7 +51,6 @@ Sentry SDK에는 다음 수집 제한을 적용한다.
 ## 4. Source Map 배포 계약
 
 `SENTRY_AUTH_TOKEN`이 있는 production build에서만 hidden source map을 생성한다. Sentry Vite plugin은 map을 `kgb-w6/kgb-front`에 업로드하고 성공 후 `dist/**/*.map`을 삭제한다.
-
 토큰이 없는 로컬·테스트·PR build는 source map을 만들지 않으므로 Sentry 계정 없이도 기존 검사를 수행할 수 있고, map 파일이 실수로 S3에 배포되지 않는다.
 
 ```text
