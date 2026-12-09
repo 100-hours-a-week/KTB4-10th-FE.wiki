@@ -84,7 +84,7 @@ Service Worker는 다음 필드를 사용한다.
 ```
 
 - BE는 식별 필드만 전송하고 Service Worker가 알림 유형별 제목과 최소 안내 문구를 구성한다. 알림 원문이나 구독 키를 Push payload에 복제하지 않는다.
-- 네 필드와 `type`·`reference_type` 조합이 유효한 가이드북 완료·일정 임박·포함 행사 변경·취소·관심 행사 변경·신규 행사 묶음 payload만 표시한다. 잘못되거나 지원하지 않는 조합은 무시한다.
+- 네개의 필드와 `type`·`reference_type` 조합이 유효한 가이드북 완료·일정 임박·포함 행사 변경·취소·관심 행사 변경·신규 행사 묶음 payload만 표시한다. 잘못되거나 지원하지 않는 조합은 무시한다.
 - `GUIDEBOOK_COMPLETED + GUIDEBOOK`은 가이드북 완성 화면, `TRIP_STARTING + GUIDEBOOK`은 대상 가이드북 목록, `GUIDEBOOK_EVENT_CHANGED|CANCELLED + GUIDEBOOK`은 영향받은 가이드북, `EVENT_CHANGED + EVENT`는 행사 상세, `NEW_EVENTS_ADDED + EVENT_LIST`는 참조 기준일의 신규 행사 목록으로 이동한다.
 - 포함 행사 변경·취소 알림으로 연 가이드북에는 생성된 내용이 자동 수정되지 않는다는 안내를 표시한다. 오래된 알림도 대상이 남아 있으면 같은 화면을 열고, 대상이 삭제됐거나 접근할 수 없으면 재시도 대신 가이드북 목록으로 이동하도록 안내한다.
 - 신규 행사 알림은 하루가 지나도 삭제하지 않고 `reference_id`의 과거 목록을 조회한다. 결과가 없거나 조회에 실패하면 전체 행사로 복귀하는 동작을 제공한다.
