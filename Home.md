@@ -1,6 +1,6 @@
 # KGB 프런트엔드 Wiki
 
-KGB는 국내 관광지와 행사를 탐색하고 여행 조건과 취향에 맞는 AI 여행 가이드북을 만드는 모바일 중심 웹 앱입니다.
+KGB는 국내 관광지와 행사를 탐색하고 사용자의 여행 조건과 취향에 맞는 AI 여행 가이드북을 만드는 모바일 중심 웹 앱입니다.
 
 [서비스](https://kguidebook.site/) · [서비스 소개](https://kguidebook.site/about) · [FE 로컬 실행](https://github.com/100-hours-a-week/KTB4-10th-FE/tree/dev#로컬에서-실행하기)
 
