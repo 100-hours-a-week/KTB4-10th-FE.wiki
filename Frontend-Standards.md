@@ -93,8 +93,8 @@ npm run build
 
 ## 7. 브라우저 지원과 Polyfill
 
-- 지원: 최신 Chrome, Safari, Edge와 해당 엔진 기반 모바일 브라우저의 현재 주요 버전.
-- 미지원: Internet Explorer와 오래된 WebView.
+- 지원: 최신 Chrome, Safari, Edge와 해당 엔진 기반 모바일 브라우저의 현재 주요 버전
+- 미지원: Internet Explorer와 오래된 WebView
 - 현재 범용 polyfill bundle을 넣지 않는다. 지원 브라우저에서 부족한 기능이 확인되면 해당 기능만 도입하고 bundle 영향을 기록한다.
 - 위치 권한, cookie, `100dvh`, safe area, iframe sandbox처럼 브라우저 차이가 큰 기능은 실제 기기 또는 동일 엔진에서 확인한다.
 
